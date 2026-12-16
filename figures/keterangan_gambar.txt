@@ -1,0 +1,23 @@
+fig1_split_data.png
+Gambar 1. Beban PJME rata-rata harian dan pembagian Train, Val, dan Test berbasis waktu. Test hanya mencakup 1 Januari sampai 3 Agustus 2018.
+
+fig1b_alur_pipeline.png
+Gambar 2. Alur pipeline: biru = data pengembangan (Train), jingga = Val, merah = Test. Test baru dibuka pada tahap terakhir.
+
+fig2_rolling_origin.png
+Gambar 3. MAE pada tiga lipatan rolling-origin (rata-rata tiga seed, batang galat = simpangan baku antar-seed).
+
+fig3_test_ci.png
+Gambar 4. MAE dan RMSE pada Test 2018 dengan selang kepercayaan 95% (bootstrap blok 7 hari, rata-rata tiga seed).
+
+fig4_selisih_dlinear.png
+Gambar 5. Selisih MAE berpasangan terhadap DLinear beserta CI 95% (bootstrap blok). Selang yang tidak memuat nol berarti perbedaan konsisten pada data yang diuji.
+
+fig5_contoh_prakiraan.png
+Gambar 6. Contoh prakiraan 24 jam (origin harian pukul 00.00) pada Val 2017, seed 42. Dua minggu ditetapkan sebelum melihat hasil (satu musim dingin, satu musim panas); bukan data Test.
+
+fig6_galat_jam_hari.png
+Gambar 7. MAE pada Val 2017 menurut jam dalam sehari dan jenis hari (rata-rata tiga seed untuk model berparameter). Analisis ini memakai Val, bukan Test.
+
+fig7_bobot_dlinear.png
+Gambar 8. Bobot DLinear (rata-rata tiga seed) untuk jam prakiraan ke-h = 0, 11, dan 23: komponen tren (atas) dan musiman (bawah).
