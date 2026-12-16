@@ -1,0 +1,12 @@
+{
+  "lulus": true,
+  "rincian": {
+    "target_train_terakhir": "2016-12-31 23:00:00",
+    "target_test_pertama": "2018-01-01 00:00:00",
+    "target_terpisah_waktu": true,
+    "scaler_hanya_dari_train": true,
+    "jam_scaler_fit": 131495,
+    "imputasi_di_batas_split": false,
+    "window_target_identik_train_vs_test": 0
+  }
+}

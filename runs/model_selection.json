@@ -1,0 +1,8 @@
+{
+  "kandidat_best_val_mse_terskala": {
+    "cnn": 0.07244913681092564,
+    "gru": 0.07728769294290803
+  },
+  "dipilih": "cnn",
+  "kriteria": "best_val_loss (Val 2017)"
+}

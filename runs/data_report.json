@@ -1,0 +1,12 @@
+{
+  "file": "data/PJME_hourly.csv",
+  "n_baris_mentah": 145366,
+  "n_baris_nan_dibuang": 0,
+  "n_pelanggaran_urutan_waktu": 6041,
+  "n_timestamp_duplikat": 4,
+  "n_jam_hilang_diimputasi": 30,
+  "celah_terpanjang_jam": 1,
+  "waktu_awal": "2002-01-01 01:00:00",
+  "waktu_akhir": "2018-08-03 00:00:00",
+  "n_jam_bersih": 145392
+}
